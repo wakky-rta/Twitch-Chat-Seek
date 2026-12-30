@@ -8,7 +8,11 @@ Twitch の配信者向けアーカイブ画面で、チャットリプレイの*
 
 ## 開発の意図・背景
 
-配信を見返すとき、チャットの反応を手がかりに該当シーンを探すことがあります。長い動画のシークバーで時刻を合わせる手間を省くため、発言に表示された経過時間から直接再生位置を指定できるようにしました。
+RTA の練習配信などでは、あとで見返したい場面やクリップにしたい場面の目印として、自分でチャット欄に決まった文字を投稿していました。配信後は、アーカイブ（VOD）のチャットリプレイでその投稿をクリックするだけで、該当の場面に移動できました。
+
+2026年12月、Twitch で[配信者向けの新しい VOD 画面](https://help.twitch.tv/articles/en_US/Knowledge/video-on-demand)の段階的な導入が始まりました。配信者アカウントでログインして自分の VOD を開くと、私の環境でも新しい画面に切り替わっていました。ところが、この画面ではチャットのメッセージをクリックしても再生位置が変わりませんでした。
+
+これまでどおりチャットを目印に使いたいと思い、Twitch Chat Seek を作りました。メッセージの本文または時刻をクリックすると、その発言時点にシークできます。
 
 ## 使い方・クイックスタート
 
@@ -45,7 +49,11 @@ In Twitch's creator VOD view, **left-click a chat replay message or its timestam
 
 ## Motivation and background
 
-Chat reactions often point to a scene worth revisiting. The script uses the elapsed time shown beside a message so you can jump to the scene without lining up the playhead on a long timeline.
+During speedrun practice and other streams, I'd type a specific character in my chat to mark moments I wanted to review or clip later. After the stream, I could click that message in the VOD's chat replay to jump straight to the moment I'd marked.
+
+In December 2026, Twitch began rolling out a [new VOD view for creators](https://help.twitch.tv/articles/en_US/Knowledge/video-on-demand). When I opened my own VODs while signed in as the broadcaster, I saw the new layout. Clicking a chat message no longer moved the playhead.
+
+I built Twitch Chat Seek so I could keep using chat to mark those moments. Clicking a message or its timestamp takes you back to the point in the VOD when the message was sent.
 
 ## Quick start and usage
 
